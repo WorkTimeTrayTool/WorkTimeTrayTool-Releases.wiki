@@ -1,4 +1,4 @@
-## 📂 Installazione (da zero)
+## 📂 Installazione applicativo (da zero)
 
 ### 1️⃣ Scarica l’ultima versione
 Apri la pagina delle release:
