@@ -8,7 +8,7 @@ Scarica il file ZIP relativo all’ultima versione disponibile. Guarda il nome d
 
 2️⃣ Estrai la cartella
 Una volta scaricato lo ZIP:
-1. estrai il contenuto WorkTimeTrayTool.exe
-2. 👉 sostituisci soltanto il file WorkTimeTrayTool.exe nella cartella in cui hai già l'applicativo installato.
+1. estrai il contenuto: _"WorkTimeTrayTool.exe"_
+2. 👉 sostituisci soltanto il file: _"WorkTimeTrayTool.exe"_ nella cartella in cui hai già l'applicativo installato.
 
 ❌ NON cancellare le altre cartelle ❌ NON rifare la configurazione
