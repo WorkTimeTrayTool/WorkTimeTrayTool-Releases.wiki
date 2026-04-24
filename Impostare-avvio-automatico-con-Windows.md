@@ -13,3 +13,8 @@ Per configurare l’avvio automatico dell’applicazione:
 
 
 Da ora in poi l’applicazione verrà avviata automaticamente all’accensione del PC.
+
+## ℹ️ Note
+
+- Assicurati che il collegamento punti alla cartella locale in cui hai copiato l’app.
+- Se modifichi la posizione della cartella, aggiorna anche lo shortcut nella cartella *Startup*.
