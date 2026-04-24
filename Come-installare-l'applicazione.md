@@ -18,3 +18,8 @@ Esempi consigliati:
 - `C:\Program Files\WorkTimeTrayTool`
 - `E:\WorkTimeTrayTool`
 <img width="860" height="191" alt="image" src="https://github.com/user-attachments/assets/e49dc9f2-e56c-40e9-a089-02064f2f6e5f" />
+
+## ℹ️ Note
+
+- Se modifichi la posizione della cartella, aggiorna anche lo shortcut nella cartella *Startup*.
+- Nella cartella verrano automaticamente create delle cartelle come : *Logs* e *Output*, **se le eliminarai verranno ricreate ma il loro contenuto sarà perso.**
