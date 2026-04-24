@@ -1,4 +1,4 @@
-## 🔄 Aggiornamento
+## 🔄 Aggiornamento dell'applicativo all'ultima versione
 
 ### 1️⃣ Scarica l’ultima versione
 Apri la pagina delle release:
