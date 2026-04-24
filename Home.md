@@ -1,1 +1,1 @@
-La guida che descrive come installare e avviare automaticamente WorkTimeTrayTool, oltre a spiegare dove trovarlo una volta in esecuzione.
+La guida che descrive come installare e avviare automaticamente **WorkTimeTrayTool**, oltre a spiegare dove trovarlo una volta in esecuzione.
