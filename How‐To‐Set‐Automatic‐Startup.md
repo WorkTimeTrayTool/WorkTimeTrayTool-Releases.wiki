@@ -8,7 +8,7 @@ Per configurare l’avvio automatico dell’applicazione:
 3. Crea un **collegamento (shortcut)** all’eseguibile `WorkTimeTrayTool.exe`
 4. Copia lo shortcut nella cartella *Startup* aperta al punto 2.
 
-<img width="1432" height="598" alt="image" src="https://github.com/user-attachments/assets/2e4824c6-14ba-4383-80a3-3f85acc5c6c0" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/2e4824c6-14ba-4383-80a3-3f85acc5c6c0" />
 
 
 
