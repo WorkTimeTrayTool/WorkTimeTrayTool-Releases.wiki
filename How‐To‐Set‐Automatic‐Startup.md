@@ -3,7 +3,7 @@
 Per configurare l’avvio automatico dell’applicazione:
 
 1. Premi **Win + R**
-2. Digita il comando: *shell:startup*
+2. Digita il comando: `shell:startup`
 3. Questo apre la cartella *Startup* di Windows.
 3. Crea un **collegamento (shortcut)** all’eseguibile `WorkTimeTrayTool.exe`
 4. Copia lo shortcut nella cartella *Startup* aperta al punto 2.
