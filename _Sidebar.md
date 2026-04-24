@@ -1,3 +1,3 @@
 - [Home](Home)
-- [🔄 Aggiornamento dell'applicativo all'ultima versione](How‐To‐Update)
+- [🔄 Aggiornamento all'ultima versione](How‐To‐Update)
 - [🚀 Avvio Automatico con Windows](How‐To‐Set‐Automatic‐Startup)
