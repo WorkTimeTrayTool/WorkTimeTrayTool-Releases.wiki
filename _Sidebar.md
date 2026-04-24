@@ -1,2 +1,2 @@
 - [Home](Home)
-- [How-To-Update](Aggiornare l'applicativo all'ultima versione)
+- [How-To-Update](How‐To‐Update)
