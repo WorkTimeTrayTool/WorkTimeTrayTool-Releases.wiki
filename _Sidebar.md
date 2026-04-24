@@ -1,3 +1,3 @@
 - [Home](Home)
 - [How-To-Update](How‐To‐Update)
-- [test](How‐To‐Set‐Automatic‐Startup)
+- [🚀 Avvio Automatico con Windows](How‐To‐Set‐Automatic‐Startup)
